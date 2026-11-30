@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:20:27Z",
+  "updated_at": "2026-11-30T18:57:52Z",
   "total": 256,
   "eventos": [
     {
@@ -1634,9 +1634,9 @@
       "uuid": "240ad6bc-e4f7-4df6-a696-7233f9697c64",
       "titulo": "Formatura 9º Ano Albino Zanatta",
       "descricao": "",
-      "data_inicio": "2026-12-14 08:00",
+      "data_inicio": "2026-12-14 09:00",
       "data_fim": "",
-      "local": "Salão Gávea",
+      "local": "Salão Paroquial",
       "categoria": "formatura",
       "status": "ativo",
       "criado_em": "2026-11-19 15:13:19"
