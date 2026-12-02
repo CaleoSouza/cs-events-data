@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T22:07:14Z",
-  "total": 257,
+  "updated_at": "2026-12-02T22:15:22Z",
+  "total": 258,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1552,6 +1552,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-11-16 19:12:54"
+    },
+    {
+      "uuid": "3af73ba1-125a-4519-b980-ca790475a6fe",
+      "titulo": "FOTOGRAFAR MISSA PEDRO",
+      "descricao": "asfsdffsd",
+      "data_inicio": "2026-12-02 08:00",
+      "data_fim": "",
+      "local": "turvo",
+      "categoria": "fotografar missa",
+      "status": "ativo",
+      "criado_em": "2026-12-02 19:15:20"
     },
     {
       "uuid": "0a808f29-a630-4207-ae75-6160bce42a41",
