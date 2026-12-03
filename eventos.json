@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T11:49:08Z",
-  "total": 257,
+  "updated_at": "2026-12-03T11:49:13Z",
+  "total": 256,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1651,17 +1651,6 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-05-29 22:12:57"
-    },
-    {
-      "uuid": "37f2edc6-42a0-42f0-9167-a65d80d0c2fd",
-      "titulo": "SESSÃO DE FORMATURA MARIA DA ROSA",
-      "descricao": "sddsdsdsfdsf",
-      "data_inicio": "2026-12-17 08:00",
-      "data_fim": "",
-      "local": "Jacinto machado",
-      "categoria": "sessão de formatura",
-      "status": "ativo",
-      "criado_em": "2026-12-02 19:07:12"
     },
     {
       "uuid": "02e7e587-2796-42d0-a820-0560d5a25db4",
