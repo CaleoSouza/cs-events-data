@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T19:26:52Z",
-  "total": 257,
+  "updated_at": "2026-12-04T19:35:39Z",
+  "total": 258,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1629,6 +1629,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-11-16 19:14:40"
+    },
+    {
+      "uuid": "d038b5ab-f106-4f37-9cff-716c0a4cb9d1",
+      "titulo": "Sessão Gestante MARIA DA PENHA",
+      "descricao": "TESTE",
+      "data_inicio": "2026-12-10 08:00",
+      "data_fim": "",
+      "local": "TESTE",
+      "categoria": "sessão gestante",
+      "status": "ativo",
+      "criado_em": "2026-12-04 16:35:37"
     },
     {
       "uuid": "14896b87-86d5-4f33-ab06-0f62553970dc",
