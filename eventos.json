@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:35:39Z",
+  "updated_at": "2026-12-07T12:12:18Z",
   "total": 258,
   "eventos": [
     {
@@ -1589,10 +1589,10 @@
     {
       "uuid": "a9a2e737-d725-4db9-94b8-5a83bca843e8",
       "titulo": "Mini Sessão Fernando Darabas",
-      "descricao": "Sessão Jardim",
+      "descricao": "Sitio gramado",
       "data_inicio": "2026-12-07 14:30",
       "data_fim": "",
-      "local": "Jardim Loja",
+      "local": "Sitio Gramado",
       "categoria": "mini sessão",
       "status": "ativo",
       "criado_em": "2026-12-04 16:26:50"
