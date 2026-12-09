@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:57:14Z",
+  "updated_at": "2026-12-09T17:06:42Z",
   "total": 258,
   "eventos": [
     {
@@ -1621,12 +1621,12 @@
     },
     {
       "uuid": "c639ff58-a887-4d64-ac62-cf92c7ff2372",
-      "titulo": "Reunião Online de Casamento Emilly e",
+      "titulo": "Reunião Online de Casamento Emilly e Guilherme",
       "descricao": "",
       "data_inicio": "2026-12-11 08:00",
       "data_fim": "",
       "local": "",
-      "categoria": "reunião online de casamento",
+      "categoria": "reunião",
       "status": "ativo",
       "criado_em": "2026-12-09 10:24:35"
     },
