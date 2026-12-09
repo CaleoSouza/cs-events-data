@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T13:13:44Z",
-  "total": 257,
+  "updated_at": "2026-12-09T13:24:38Z",
+  "total": 258,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1618,6 +1618,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-11-16 19:14:40"
+    },
+    {
+      "uuid": "c639ff58-a887-4d64-ac62-cf92c7ff2372",
+      "titulo": "Reunião Online de Casamento Emilly e",
+      "descricao": "",
+      "data_inicio": "2026-12-11 08:00",
+      "data_fim": "",
+      "local": "",
+      "categoria": "reunião online de casamento",
+      "status": "ativo",
+      "criado_em": "2026-12-09 10:24:35"
     },
     {
       "uuid": "14896b87-86d5-4f33-ab06-0f62553970dc",
