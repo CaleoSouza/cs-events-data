@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:32:38Z",
+  "updated_at": "2026-12-09T13:12:24Z",
   "total": 257,
   "eventos": [
     {
@@ -1609,17 +1609,6 @@
       "criado_em": "2026-05-29 22:07:37"
     },
     {
-      "uuid": "5dea838c-7065-4bd1-b9d0-d875e9d2cd0a",
-      "titulo": "Mini Sessão Mariani e Fabricio",
-      "descricao": "16:30h - Mini Sessão Familia  R$380,00",
-      "data_inicio": "2026-12-08 14:00",
-      "data_fim": "",
-      "local": "Jardim Loja",
-      "categoria": "mini sessão",
-      "status": "ativo",
-      "criado_em": "2026-10-27 15:36:46"
-    },
-    {
       "uuid": "e4c9b579-a8b6-4837-ac7e-c82430c6e66b",
       "titulo": "Particular Zé Souza",
       "descricao": "Ir em Florianópolis buscar a Gisa que está vindo da Alemanha.",
@@ -1662,6 +1651,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-05-29 22:12:57"
+    },
+    {
+      "uuid": "5dea838c-7065-4bd1-b9d0-d875e9d2cd0a",
+      "titulo": "Mini Sessão Família Mariani e Fabrício",
+      "descricao": "",
+      "data_inicio": "2026-12-17 14:00",
+      "data_fim": "",
+      "local": "Jardim Loja",
+      "categoria": "mini sessão família",
+      "status": "ativo",
+      "criado_em": "2026-10-27 15:36:46"
     },
     {
       "uuid": "02e7e587-2796-42d0-a820-0560d5a25db4",
