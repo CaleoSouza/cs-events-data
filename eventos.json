@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T13:13:09Z",
+  "updated_at": "2026-12-09T13:13:44Z",
   "total": 257,
   "eventos": [
     {
@@ -1588,12 +1588,12 @@
     },
     {
       "uuid": "a9a2e737-d725-4db9-94b8-5a83bca843e8",
-      "titulo": "Mini Sessão Fernando Darabas",
-      "descricao": "Sitio gramado",
+      "titulo": "Sessão Família Fernando Darabas",
+      "descricao": "",
       "data_inicio": "2026-12-07 14:30",
       "data_fim": "",
-      "local": "Sitio Gramado",
-      "categoria": "mini sessão",
+      "local": "Sitio Gramado - Araranguá / SC",
+      "categoria": "sessão família",
       "status": "ativo",
       "criado_em": "2026-12-04 16:26:50"
     },
