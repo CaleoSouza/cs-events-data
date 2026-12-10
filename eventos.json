@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T17:06:42Z",
-  "total": 258,
+  "updated_at": "2026-12-10T23:11:06Z",
+  "total": 259,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1662,6 +1662,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-05-29 22:12:57"
+    },
+    {
+      "uuid": "ea649754-c0d9-40cd-a044-23a72f28d3f0",
+      "titulo": "Casamento TESTE",
+      "descricao": "DSAFDSFGDSFGDF",
+      "data_inicio": "2026-12-16 12:00",
+      "data_fim": "",
+      "local": "UHASDIOUHAS",
+      "categoria": "casamento",
+      "status": "ativo",
+      "criado_em": "2026-12-10 20:11:03"
     },
     {
       "uuid": "5dea838c-7065-4bd1-b9d0-d875e9d2cd0a",
