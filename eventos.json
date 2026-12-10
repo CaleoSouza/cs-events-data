@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T23:11:13Z",
-  "total": 259,
+  "updated_at": "2026-12-10T23:12:51Z",
+  "total": 260,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -1112,6 +1112,17 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-10-28 19:43:25"
+    },
+    {
+      "uuid": "587c3e77-6f5a-4881-a7e9-c8e0a7bdc1f5",
+      "titulo": "15 Anos tTETSSS",
+      "descricao": "ASDSAASDAS",
+      "data_inicio": "2026-11-06 08:00",
+      "data_fim": "",
+      "local": "",
+      "categoria": "15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-10 20:12:48"
     },
     {
       "uuid": "5598f035-db7e-488c-8972-3268072eb185",
