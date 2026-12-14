@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T13:20:21Z",
-  "total": 261,
+  "updated_at": "2026-12-14T13:21:27Z",
+  "total": 262,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2872,6 +2872,17 @@
       "categoria": "pré wedding",
       "status": "ativo",
       "criado_em": "2026-12-14 10:20:17"
+    },
+    {
+      "uuid": "e86db552-8980-4287-8d8d-0e50ff9ad83b",
+      "titulo": "Casamento Emilly e Guilherme",
+      "descricao": "",
+      "data_inicio": "2028-07-15 08:00",
+      "data_fim": "",
+      "local": "Sitio Maria - Nova Veneza / SC",
+      "categoria": "casamento",
+      "status": "ativo",
+      "criado_em": "2026-12-14 10:21:24"
     }
   ]
 }
