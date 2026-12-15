@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T12:23:29Z",
-  "total": 263,
+  "updated_at": "2026-12-15T14:03:09Z",
+  "total": 264,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2065,6 +2065,18 @@
       "categoria": "pré wedding",
       "status": "ativo",
       "criado_em": "2026-06-19 18:49:05"
+    },
+    {
+      "uuid": "c2b87c57-9a34-4028-83e4-c7cb5a56a310",
+      "titulo": "15 Anos Emili Teixeira",
+      "descricao": "Making Of: 16:30h\nLocal: Salão de Beleza da Marisa - JM\nAniversário: 19:00h\nLocal: Gávea Tênis Clube – Jacinto Machado / SC",
+      "data_inicio": "2027-01-30",
+      "data_fim": "",
+      "local": "Gávea Tenis Clube",
+      "inicia_as": "16:30h",
+      "categoria": "15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-15 11:03:07"
     },
     {
       "uuid": "2ccfbce5-9cd9-45bf-9ee0-3710cc1c989c",
