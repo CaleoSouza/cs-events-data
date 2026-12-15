@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T22:35:57Z",
-  "total": 262,
+  "updated_at": "2026-12-15T12:23:29Z",
+  "total": 263,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2005,6 +2005,18 @@
       "categoria": "férias",
       "status": "ativo",
       "criado_em": "2026-10-19 12:00:15"
+    },
+    {
+      "uuid": "818d80ad-b60a-4761-94b7-093eb7c2ae9b",
+      "titulo": "Particular Julia",
+      "descricao": "Chá de bebê Tamires.",
+      "data_inicio": "2027-01-16",
+      "data_fim": "",
+      "local": "",
+      "inicia_as": "",
+      "categoria": "particular",
+      "status": "ativo",
+      "criado_em": "2026-12-15 09:23:26"
     },
     {
       "uuid": "a1ebb233-81fe-456a-b0ef-5660f0a84633",
