@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T14:03:33Z",
-  "total": 264,
+  "updated_at": "2026-12-16T20:04:28Z",
+  "total": 263,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2077,18 +2077,6 @@
       "categoria": "15 anos",
       "status": "ativo",
       "criado_em": "2026-12-15 11:03:07"
-    },
-    {
-      "uuid": "2ccfbce5-9cd9-45bf-9ee0-3710cc1c989c",
-      "titulo": "Particular Férias da Júlia",
-      "descricao": "",
-      "data_inicio": "2027-02-01",
-      "data_fim": "",
-      "local": "",
-      "inicia_as": "",
-      "categoria": "particular",
-      "status": "ativo",
-      "criado_em": "2026-09-17 15:36:54"
     },
     {
       "uuid": "b9e29ecb-f6ba-493b-bda5-d42134e6fe78",
