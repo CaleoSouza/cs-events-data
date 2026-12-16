@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:04:54Z",
-  "total": 257,
+  "updated_at": "2026-12-16T20:04:57Z",
+  "total": 256,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2089,18 +2089,6 @@
       "categoria": "mini sessão",
       "status": "ativo",
       "criado_em": "2026-09-23 16:42:31"
-    },
-    {
-      "uuid": "d8a0eaab-d090-4c83-b71d-270e2ba89e72",
-      "titulo": "Particular Férias da Júlia",
-      "descricao": "",
-      "data_inicio": "2027-02-08",
-      "data_fim": "",
-      "local": "",
-      "inicia_as": "",
-      "categoria": "particular",
-      "status": "ativo",
-      "criado_em": "2026-09-17 15:37:44"
     },
     {
       "uuid": "a6de9b8e-1f32-4da8-b539-f2ed6b9f1fa6",
