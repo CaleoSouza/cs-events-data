@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:13:08Z",
+  "updated_at": "2026-12-17T12:18:17Z",
   "total": 265,
   "eventos": [
     {
@@ -2043,6 +2043,18 @@
       "criado_em": "2026-10-21 17:09:42"
     },
     {
+      "uuid": "d2dc0940-d5c8-435c-8b37-f0afdfda9584",
+      "titulo": "Mini Sessão Gestante Carol e Luan",
+      "descricao": "Opção 02 - PAGO",
+      "data_inicio": "2027-01-26",
+      "data_fim": "",
+      "local": "Jardim Souza Foto Art",
+      "inicia_as": "16:30h",
+      "categoria": "mini sessão",
+      "status": "ativo",
+      "criado_em": "2026-12-17 09:02:02"
+    },
+    {
       "uuid": "15f237cc-e875-49e6-8a89-27ff4368c73d",
       "titulo": "Pré Wedding Andressa e Tiago",
       "descricao": "Sessão Prata\nNascer do Sol em Torres / RS",
@@ -2245,18 +2257,6 @@
       "categoria": "infantil",
       "status": "ativo",
       "criado_em": "2026-06-19 18:51:43"
-    },
-    {
-      "uuid": "d2dc0940-d5c8-435c-8b37-f0afdfda9584",
-      "titulo": "Mini Sessão Gestante Carol e Luan",
-      "descricao": "Opção 02 - PAGO",
-      "data_inicio": "2027-02-16",
-      "data_fim": "",
-      "local": "Jardim Souza Foto Art",
-      "inicia_as": "16:30h",
-      "categoria": "mini sessão gestante",
-      "status": "ativo",
-      "criado_em": "2026-12-17 09:02:02"
     },
     {
       "uuid": "9d30c23e-9241-413c-ba74-5ac82ac9f217",
