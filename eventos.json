@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T14:52:35Z",
-  "total": 265,
+  "updated_at": "2026-12-21T18:45:23Z",
+  "total": 266,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2293,6 +2293,18 @@
       "categoria": "15 anos",
       "status": "ativo",
       "criado_em": "2026-06-19 18:52:53"
+    },
+    {
+      "uuid": "e27663dc-03be-4767-8c4e-3d96f8c7f254",
+      "titulo": "Sessão 15 Anos Helena",
+      "descricao": "Mari Zingler \nSessão Diamante",
+      "data_inicio": "2027-03-04",
+      "data_fim": "",
+      "local": "Torres/RS",
+      "inicia_as": "Dia Inteiro",
+      "categoria": "sessão 15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-21 15:45:20"
     },
     {
       "uuid": "29c023f7-6bc3-409f-bf99-e81b9c2f5b80",
