@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:16:26Z",
-  "total": 266,
+  "updated_at": "2026-12-22T21:14:41Z",
+  "total": 267,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2005,6 +2005,18 @@
       "categoria": "férias",
       "status": "ativo",
       "criado_em": "2026-10-19 12:00:15"
+    },
+    {
+      "uuid": "4c6b7ad3-07a3-432e-adba-d38d943b4414",
+      "titulo": "Sessão 15 Anos Laura Patel Recco",
+      "descricao": "Opção Prata",
+      "data_inicio": "2027-01-07",
+      "data_fim": "",
+      "local": "Praia Grande",
+      "inicia_as": "15:30h",
+      "categoria": "sessão 15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-22 18:14:39"
     },
     {
       "uuid": "818d80ad-b60a-4761-94b7-093eb7c2ae9b",
