@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:14:46Z",
-  "total": 267,
+  "updated_at": "2026-12-22T21:16:02Z",
+  "total": 268,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2029,6 +2029,18 @@
       "categoria": "particular",
       "status": "ativo",
       "criado_em": "2026-12-15 09:23:26"
+    },
+    {
+      "uuid": "e1077c6a-285b-4655-8cb2-d3e97a2940e6",
+      "titulo": "15 Anos Laura Patel Recco",
+      "descricao": "Cobertura Fotográfica da Festa de 15 Anos de Laura Patel Recco\n- Opção Selecionada: 02\n- Data: 16 de Janeiro de 2027 (Sábado)\n- Horário do Início dos trabalhos: 17:30h\n- Horário do Início do Aniversário: 19:30h\n- Local da Recepção e Festa: Grota Bier Pizza Bar – Praia Grande / SC",
+      "data_inicio": "2027-01-16",
+      "data_fim": "",
+      "local": "Grota Bier Pizza Bar – Praia Grande / SC",
+      "inicia_as": "17:30h",
+      "categoria": "15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-22 18:15:58"
     },
     {
       "uuid": "a1ebb233-81fe-456a-b0ef-5660f0a84633",
