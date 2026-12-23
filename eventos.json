@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T22:59:46Z",
-  "total": 269,
+  "updated_at": "2026-12-23T23:00:04Z",
+  "total": 270,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2677,6 +2677,18 @@
       "categoria": "cobertura de evento",
       "status": "ativo",
       "criado_em": "2026-10-05 10:53:00"
+    },
+    {
+      "uuid": "6062e1a1-cf6c-4ef7-8a8d-2f088fb2c3b1",
+      "titulo": "15 Anos Helena Zacca",
+      "descricao": "",
+      "data_inicio": "2027-05-01",
+      "data_fim": "",
+      "local": "",
+      "inicia_as": "",
+      "categoria": "15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-23 20:00:01"
     },
     {
       "uuid": "5cbc2afa-a5b5-48a6-9e80-2967722767dc",
