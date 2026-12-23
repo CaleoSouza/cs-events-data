@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T21:16:02Z",
-  "total": 268,
+  "updated_at": "2026-12-23T22:59:43Z",
+  "total": 269,
   "eventos": [
     {
       "uuid": "ff8c549f-d422-4333-bf01-7bb0f6577f45",
@@ -2317,6 +2317,18 @@
       "categoria": "15 anos",
       "status": "ativo",
       "criado_em": "2026-06-19 18:52:53"
+    },
+    {
+      "uuid": "e422c663-a495-4d7d-9d30-f56ab973a211",
+      "titulo": "Sessão 15 Anos Helena Zacca",
+      "descricao": "Sessão Diamante - Castelo Belvedere",
+      "data_inicio": "2027-03-02",
+      "data_fim": "",
+      "local": "",
+      "inicia_as": "",
+      "categoria": "sessão 15 anos",
+      "status": "ativo",
+      "criado_em": "2026-12-23 19:59:41"
     },
     {
       "uuid": "e27663dc-03be-4767-8c4e-3d96f8c7f254",
